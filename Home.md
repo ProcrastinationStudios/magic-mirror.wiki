@@ -12,4 +12,4 @@ This project is for our 4th year capstone as part of the undergraduate software 
  > Magic Mirror is a framework built on raw Kinect data streams to allow building of custom applications that utilize body movement tracking in C++ using GLFW, OpenGL for rendering, and OpenCV for image processing.
 [Capstone Projects](http://www.site.uottawa.ca/~lpeyton/projects.html)
 
-Our overall goal for this project is to add various functionality to the Magic Mirror framework, to enhance is capabilities and usability. Some of the features include user interface improvements, new gesture interactions, modern games and graphics. After our first meeting with our client we will be able to define our project's focus.
+Our overall goal for this project is to add various functionality to the Magic Mirror framework, to enhance its capabilities and usability. Some of the features include user interface improvements, new gesture interactions, modern games and graphics. After our first meeting with our client we will be able to define our project's focus.

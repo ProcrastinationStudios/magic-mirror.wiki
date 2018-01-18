@@ -14,7 +14,7 @@ This project is for our 4th year capstone as part of the undergraduate software 
 
 Our overall goal for this project is to add various functionality to the Magic Mirror framework, to enhance its capabilities and usability. Some of the features to be implemented include user interface improvements, new gesture interactions, modern games and graphics. After our first meeting with our client we will be able to define our project's focus.
 <br /><br />
-Our team is excited to expand on new technology especially in the medical field. Before starting this project the team as limited knowledge in Kinect development, specifically for this project. we look forward to learning new  languages, frameworks and figuring out how to put everything together. From this project we are expecting to gain industry experience in developing and delivering a software product to our customer.
+Our team is excited to expand on new technology especially in the medical field. Before starting this project the team has limited knowledge in Kinect development, specifically for this project. we look forward to learning new  languages, frameworks and figuring out how to put everything together. From this project we are expecting to gain industry experience in developing and delivering a software product to our customer.
 <br />
 <br />
 ## Team interests

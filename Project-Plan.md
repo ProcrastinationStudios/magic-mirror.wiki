@@ -3,8 +3,6 @@ Definition on used Tags:TBD <br />
 How we plan to run code review:Two other people will code review one persons code, within 1 day of a pull request <br />
 How builds will work:
 
-
-<br />
 ## Project Workflow
 1. Decide if we should move from Triage to To-Do in relevant Sprint. _TBD in triage meetings._ <br />
 2. When you are ready to work on this issue move from To-Do to In-Progress and assign to yourself. <br />

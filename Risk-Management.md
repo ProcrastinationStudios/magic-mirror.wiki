@@ -9,4 +9,9 @@
 
 Statuses: identified, investigating, managing, closed
 
-**Challenges**
+**Engineering Challenges**
+
+**Organisational Challenges**
+
+**Deployment Challenges**
+

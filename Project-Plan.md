@@ -1,7 +1,9 @@
 For sprints: using github projects <br />
 Definition on used Tags:TBD <br />
 How we plan to run code review:Two other people will code review one persons code, within 1 day of a pull request <br />
-How builds will work:
+
+## Automation
+Since we are following the agile methodology and will have continuous integration and continuous delivery, we will be using Jenkins to automate building, testing, and delivering or deploying software.
 
 ## Project Workflow
 1. Decide if we should move from Triage to To-Do in relevant Sprint. _TBD in triage meetings._ <br />

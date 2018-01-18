@@ -7,3 +7,5 @@
 **Build Manager:** Tyler Metade <br />
 **Architect:** Matthew Tam
 
+## About the Project
+> Magic Mirror is a framework built on raw Kinect data streams to allow building of custom applications that utilize body movement tracking in C++ using GLFW, OpenGL for rendering, and OpenCV for image processing.

@@ -1,9 +1,25 @@
-To be Determined:
+##Git
+1. Download the latest Git for Windows Installer
+    * http://gitforwindows.org/
+2. Follow the installer and git setup steps
+3. Once git has successfully installed, open the command prompt and type in the following commands
+    `git config --global user.name "GITHUB_USERNAME"`
+    `git config --global user.email "GITHUB_EMAIL"`
 
-We have not determined our projects scope but have an understanding of what the framework includes.
+## Visual Studio (Community Edition) 2017
+1. Install Visual Studio (community Edition) 2017 from their website
+    * https://www.visualstudio.com/downloads/
+2. Then C++ support will have to be added to Visual Studio
+    * In Visual Studio go to Tools > Get Tools and Features
+    * Select Desktop Develop with C++
+        *This will install all dependencies needed to use C++ on Visual Studio
 
 ## C++
 http://www.cplusplus.com/
+
+##CMAKE
+
+
 
 ## OpenGL
 https://www.opengl.org/

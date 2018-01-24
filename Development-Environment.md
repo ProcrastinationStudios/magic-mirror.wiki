@@ -1,4 +1,4 @@
-##Git
+## Git
 1. Download the latest Git for Windows Installer
     * http://gitforwindows.org/
 2. Follow the installer and git setup steps

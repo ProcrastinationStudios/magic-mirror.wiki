@@ -25,6 +25,8 @@ http://www.cplusplus.com/
 https://www.opengl.org/
 
 ## OpenCV
+1. Download OpenCV version 3.3.1
+    * https://opencv.org/releases.html
 https://opencv.org/
 
 ## Boost(Asio, etc.)

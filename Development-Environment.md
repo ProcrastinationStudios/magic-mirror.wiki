@@ -11,7 +11,7 @@
     * https://www.visualstudio.com/downloads/
 2. Then C++ support will have to be added to Visual Studio
     * In Visual Studio go to Tools > Get Tools and Features
-    * Select Desktop Develop with C++
+    * Select Desktop Development with C++
         *This will install all dependencies needed to use C++ on Visual Studio
 
 ## C++

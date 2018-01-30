@@ -35,6 +35,8 @@ add the library directory for your version of OpenCV, ex "C:\OpenCV-3.3.1\opencv
 14. Then Navigate to, Project -> Properties -> Configuration Properties -> Linker -> Input -> Additional Dependencies and add "opencv_world320d.lib", this is located C:\OpenCV-3.3.1\opencv\build\x64\vc14\lib
 15.Run the program
 
+_This guide was based off of https://github.com/MicrocontrollersAndMore/OpenCV_3_Windows_10_Installation_Tutorial_
+
 ## C++
 http://www.cplusplus.com/
 

@@ -14,6 +14,27 @@
     * Select Desktop Development with C++
         *This will install all dependencies needed to use C++ on Visual Studio
 
+## OpenCV
+1. Download OpenCV version 3.3.1
+    * https://opencv.org/releases.html
+https://opencv.org/
+
+2. Make a folder C:/OpenCV-3.3.1
+3. Run the downloaded OpenCV executable then extract files to "C:\OpenCV-3.3.1"
+4. Add C:\OpenCV-3.3.1\opencv\build\x64\vc14\bin to the Environment Variable PATH
+5. Copy the code in  https://github.com/MicrocontrollersAndMore/OpenCV_3_Windows_10_Installation_Tutorial/blob/master/CannyStill.cpp
+6. In Visual Studio, navigate to File > New > Project, and choose Visual C++ Empty Project
+7. Right Click on Solution Explorer, choose Add -> New Item, and choose C++ File
+8. Paste the CannyStill.cpp code in the empty C++ file.
+9. Add an image named "image.jpg" in C:\Users\"YOUR_USER_NAME"\NEED TO FIND TH PATH THING
+10. In the Visual Studio toolbar, verify that "Solution Configurations" is set to "Debug", then change "Solution Platforms" to "x64"
+11. Then in Visual Studio, navigate to Project > (project name) Properties > Configuration Properties > VC++ Directories > Include Directories, add the include directory for your version of OpenCV, ex "C:\OpenCV-3.3.1\opencv\build\include"
+12. Then navigate to Project > Properties > Configuration Properties > VC++ Directories > Library Directories:
+add the library directory for your version of OpenCV, ex "C:\OpenCV-3.3.1\opencv\build\x64\vc14\lib"
+13. If you currently **do not** have Windows 10 configured to allow viewing / editing of file extensions, go to: right-click on Start -> Control Panel -> View by: Large icons -> File Explorer Options -> View tab -> uncheck "Hide extensions for known file types"
+14. Then Navigate to, Project -> Properties -> Configuration Properties -> Linker -> Input -> Additional Dependencies and add "opencv_world320d.lib", this is located C:\OpenCV-3.3.1\opencv\build\x64\vc14\lib
+15.Run the program
+
 ## C++
 http://www.cplusplus.com/
 
@@ -23,11 +44,6 @@ http://www.cplusplus.com/
 
 ## OpenGL
 https://www.opengl.org/
-
-## OpenCV
-1. Download OpenCV version 3.3.1
-    * https://opencv.org/releases.html
-https://opencv.org/
 
 ## Boost(Asio, etc.)
 http://www.boost.org/

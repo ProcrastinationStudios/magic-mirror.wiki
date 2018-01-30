@@ -37,28 +37,9 @@ add the library directory for your version of OpenCV, ex "C:\OpenCV-3.3.1\opencv
 
 _This guide was based off of https://github.com/MicrocontrollersAndMore/OpenCV_3_Windows_10_Installation_Tutorial_
 
-## C++
-http://www.cplusplus.com/
-
 ## CMAKE
-
-
-
-## OpenGL
-https://www.opengl.org/
-
-## Boost(Asio, etc.)
-http://www.boost.org/
-http://www.boost.org/doc/libs/1_66_0/doc/html/boost_asio.html
-
-## GLFW
-http://www.glfw.org/
 
 ## Kinect SDK
 https://developer.microsoft.com/en-us/windows/kinect/tools
 https://msdn.microsoft.com/library/dn799271.aspx
 https://andreasassetti.wordpress.com/2015/11/02/develop-a-game-using-unity3d-with-microsoft-kinect-v2/
-
-
-
-and the standalone portal for telerehab uses:C#, UWP, MySQL

@@ -2,7 +2,8 @@
 
 **Legal Issues** – Are there any applicable laws or legislation that will be relevant to the use and/or the construction of the system you are building? 
 
-* When streaming patient data in real-time over a network, we need to be aware of the network security otherwise there could be a potential breach of privacy
+* When streaming patient data in real-time over a network, we need to be aware of the network security otherwise there could be a potential breach of privacy.
+* We need to remember the laws for Ontario found at this link: https://www.ontario.ca/laws/statute/04p03#BK41
 
 **Standards** – What technical standards are relevant to the software system you will build?  These could be government standards, industry standards, or even just conventions that are followed in the market for your system.  Be sure to clearly identify what type of standard you are talking about and who is the relevant authority for the standard.
 
